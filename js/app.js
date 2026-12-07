@@ -3,7 +3,7 @@
 
 const text = document.getElementById("text");
 const button0 = document.getElementById("button0");
-
+const resetButton = document.getElementById("resetButton");
 
 
 
@@ -24,6 +24,11 @@ let clicks = 0;
 
 // FUNCTIONS
 
+function resetGame() {
+  clicks = 0;
+  button0.textContent = "Click me";
+  text.innerText = "Heeeey!";
+}
 
 function changeText() {
   clicks = clicks + 1000;
@@ -49,6 +54,7 @@ function scoreCheck() {
 
 
 button0.addEventListener("click", changeText);
+resetButton.addEventListener("click", resetGame);
 
 
 
